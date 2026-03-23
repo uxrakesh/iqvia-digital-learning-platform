@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --font-family: 'Noto Sans', sans-serif;
+  --background: #ffffff;
+  --foreground: #2B3A42;
+  --card: #ffffff;
+  --card-foreground: #2B3A42;
+  --popover: #ffffff;
+  --popover-foreground: #2B3A42;
+  --primary: #140B42;
+  --primary-foreground: #ffffff;
+  --secondary: #E8EEF3;
+  --secondary-foreground: #140B42;
+  --muted: #F4F4F4;
+  --muted-foreground: #606B71;
+  --accent: #BFD4E1;
+  --accent-foreground: #140B42;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: #CACED0;
+  --input: transparent;
+  --input-background: #F4F4F4;
+  --switch-background: #CACED0;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+  --ring: #4080A5;
+  --chart-1: #140B42;
+  --chart-2: #005587;
+  --chart-3: #4080A5;
+  --chart-4: #7FAAC3;
+  --chart-5: #00A3E0;
+  --radius: 0.625rem;
+  --sidebar: #F4F4F4;
+  --sidebar-foreground: #2B3A42;
+  --sidebar-primary: #140B42;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #E8EEF3;
+  --sidebar-accent-foreground: #2B3A42;
+  --sidebar-border: #CACED0;
+  --sidebar-ring: #4080A5;
+  /* IQVIA brand colors as custom properties */
+  --iqvia-indigo: #140B42;
+  --iqvia-dark-blue: #005587;
+  --iqvia-mid-blue: #4080A5;
+  --iqvia-light-blue: #7FAAC3;
+  --iqvia-pale-blue: #BFD4E1;
+  --iqvia-cyan: #00A3E0;
+  --iqvia-charcoal: #2B3A42;
+  --iqvia-charcoal-75: #606B71;
+  --iqvia-charcoal-50: #959CA0;
+  --iqvia-charcoal-25: #CACED0;
+  --iqvia-charcoal-5: #F4F4F4;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-sans: 'Noto Sans', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Noto Sans', sans-serif;
+  }
+
+  /* Ensure action buttons are bold, excluding form controls */
+  button:not([role="combobox"]):not([role="option"]):not([aria-haspopup]):not(.select-trigger) {
+    font-weight: var(--font-weight-bold) !important;
+  }
+  
+  /* Specifically target common action button classes */
+  .btn,
+  button[type="submit"],
+  button[type="button"]:not([role="combobox"]) {
+    font-weight: var(--font-weight-bold) !important;
+  }
+}
+
+/* iOS-inspired glass morphism and modern effects */
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(20, 11, 66, 0.08);
+}
+
+.glass-card-dark {
+  background: rgba(20, 11, 66, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+}
+
+.glossy-button {
+  background: linear-gradient(135deg, #140B42 0%, #1a0f58 100%);
+  box-shadow: 
+    0 4px 16px rgba(20, 11, 66, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glossy-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 24px rgba(20, 11, 66, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.glossy-button:active {
+  transform: translateY(0px);
+  box-shadow: 
+    0 2px 8px rgba(20, 11, 66, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.iqvia-gradient {
+  background: linear-gradient(135deg, #140B42 0%, #005587 50%, #4080A5 100%);
+}
+
+.iqvia-gradient-subtle {
+  background: linear-gradient(135deg, rgba(20, 11, 66, 0.03) 0%, rgba(0, 85, 135, 0.03) 100%);
+}
+
+.floating-shadow {
+  box-shadow: 
+    0 4px 16px rgba(0, 0, 0, 0.06),
+    0 8px 32px rgba(0, 0, 0, 0.04);
+}
+
+/* Wide spread shadow for Existing Requests pill containers */
+.glass-card.pill-shadow {
+  box-shadow: 0 8px 32px 0 rgba(20, 11, 66, 0.08);
+}
+
+.bottom-nav-shadow {
+  box-shadow: 
+    0 -4px 16px rgba(0, 0, 0, 0.08),
+    0 -2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Smooth scrolling for iOS feel */
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Navbar responsive: dropdown wraps to second row below 440px */
+.navbar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px 8px;
+}
+
+.navbar-wrap .navbar-dropdown {
+  order: 2;
+  margin-left: auto;
+}
+
+.navbar-wrap .navbar-profile {
+  order: 3;
+}
+
+@media (max-width: 440px) {
+  .navbar-wrap {
+    flex-wrap: wrap;
+  }
+
+  .navbar-wrap .navbar-dropdown {
+    order: 3;
+    margin-left: 0;
+    width: 100%;
+    padding-top: 4px;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .navbar-wrap .navbar-profile {
+    order: 2;
+    margin-left: auto;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+  font-family: 'Noto Sans', sans-serif;
+}
+
+/* Fix invalid font-family references used in inline Tailwind classes.
+   "Noto Sans:Bold", "Noto Sans:Medium", "Noto Sans:Regular" are not real fonts.
+   Override them all back to "Noto Sans" loaded from Google CDN. */
+[class*="Noto_Sans:Bold"],
+[class*="Noto_Sans:Medium"],
+[class*="Noto_Sans:Regular"] {
+  font-family: 'Noto Sans', sans-serif !important;
+}
